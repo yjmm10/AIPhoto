@@ -1,0 +1,8 @@
+{
+  "name": "MomentAI - 灵感时刻",
+  "description": "Capture the current moment, location, and weather to generate poetic copy and artistic imagery using AI.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
